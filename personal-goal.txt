@@ -2,3 +2,4 @@ Resolusi Tahun 2026 ini
 1.immo 200
 2.belajar vue.js
 3.tetap hidup
+4.makan dimsum mentai
